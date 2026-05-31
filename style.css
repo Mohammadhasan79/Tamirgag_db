@@ -1,0 +1,11 @@
+
+body {
+    @charset "UTF-8";
+    direction: rtl;
+    font-family: 'Vazir', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.container {
+    margin-top: 40px;
+}
